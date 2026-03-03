@@ -32,7 +32,7 @@ const TermsSection = () => {
   const contactUsRef = useRef(null);
 
   // Map section ids to refs
-  const refs = {
+  const refs = React.useMemo(() => ({
     eligibility: eligibilityRef,
     "use-of-services": useOfServicesRef,
     "intellectual-property": intellectualPropertyRef,
@@ -43,7 +43,7 @@ const TermsSection = () => {
     "governing-law": governingLawRef,
     "changes-to-terms": changesToTermsRef,
     "contact-us": contactUsRef,
-  };
+  }), []);
 
   const [active, setActive] = useState(termsSections[0].id);
 

@@ -2,7 +2,7 @@ import React from "react";
 import "./ContactSection.css"
 import { Container,  Row,  Col,  Form,  Button,  Image,  InputGroup,  Dropdown,} from "react-bootstrap";
 import { FaEnvelope, FaPhone } from "react-icons/fa";
-import isoCertified from "../../assets/iso-certified.svg"; // Place your ISO image here
+// import isoCertified from "../../assets/iso-certified.svg"; // unused, removed
 import Contactusbg from "../../assets/Contactus-bg.png"; // Place your ISO image here
 import Contactus1 from "../../assets/Contactus-1.png"; // Place your ISO image here
 import Contactus2 from "../../assets/Contactus-2.png"; // Place your ISO image here
@@ -101,11 +101,11 @@ const ContactSection = () => (
             </div>
             <hr className="my-lg-3 my-3 text-muted "/>
             <div className="d-flex gap-3 mt-2 fw-semibold">
-              <a href="#" className="text-primary text-decoration-none">
+              <a href="/terms" className="text-primary text-decoration-none">
                 Terms of Use
               </a>
               <span className="text-muted">&nbsp;|&nbsp;</span> 
-              <a href="#" className="text-primary text-decoration-none">
+              <a href="/privacy" className="text-primary text-decoration-none">
                 Privacy Policy
               </a>
             </div>

@@ -1,14 +1,11 @@
 import React from "react";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "./Visions.css";
-import { Col, Image, Row } from "react-bootstrap";
+import { Col,  Row } from "react-bootstrap";
 import MissionIcon1 from "../../assets/icon-Accessibility.svg";
 import MissionIcon2 from "../../assets/icon-Trust.svg";
 import MissionIcon3 from "../../assets/icon-Innovation.svg";
-import MissionIcon4 from "../../assets/icon-Deliver-Value.png";
 
 import black_suit_2 from "../../assets/black_suit-2.png";
 

@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState } from "react";
 import AOS from "aos";
 import { Col, Image, Row } from "react-bootstrap";
 import "./HeroSection.css";
-import { FaArrowRight } from "react-icons/fa6";
 import LogoIcon from "../../assets/logoIcon.png";
 import BookNurse from "../../assets/BookNurse.png";
 import BookOnlineConsultation from "../../assets/BookOnlineConsultation.png";
@@ -56,12 +55,12 @@ const HeroSection = () => {
 
     const intervalRef = useRef(null);
 
-    const startAutoPlay = () => {
+    const startAutoPlay = React.useCallback(() => {
     stopAutoPlay();
     intervalRef.current = setInterval(() => {
       setActiveIndex((prev) => (prev + 1) % services.length);
     }, AUTO_PLAY_DELAY);
-  };
+  }, []);
 
   const stopAutoPlay = () => {
     if (intervalRef.current) clearInterval(intervalRef.current);
@@ -79,8 +78,7 @@ const HeroSection = () => {
   useEffect(() => {
     startAutoPlay();
     return stopAutoPlay;
-  }, []);
-
+  }, [startAutoPlay]);
   const next = () => {
     setActiveIndex((prev) => (prev + 1) % services.length);
     startAutoPlay();
@@ -94,15 +92,17 @@ const HeroSection = () => {
   };
 
   useEffect(() => {
-    AOS.init({ duration: 1000,duration: 1000,easing: "ease-in-out", 
+    AOS.init({
+      duration: 1000,
+      easing: "ease-in-out",
       once: false,   // set to true if you want animation only once
-      mirror: false, });
+      mirror: false,
+    });
 
-      setTimeout(() => {
-    AOS.refresh();
-  }, 100);
+    setTimeout(() => {
+      AOS.refresh();
+    }, 100);
   }, []);
-
   return (
     <section className="HeroSection">
       <div className="customContainer py-5">
@@ -169,8 +169,8 @@ const HeroSection = () => {
 
                       return (
                         <div
-                          key={item.id}
-                          className={`circle-item ${isActive ? "active" : ""}  ${item.title == "Book Home Visit" || item.title == "Imaging Test" ? "test" : ""}`}
+                          key={index}
+                          className={`circle-item ${isActive ? "active" : ""}  ${item.title === "Book Home Visit" || item.title === "Imaging Test" ? "test" : ""}`}
                           style={{
                             transform: `
                               rotate(${angle}deg)

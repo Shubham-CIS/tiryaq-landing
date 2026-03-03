@@ -1,7 +1,6 @@
 import React, { useEffect } from "react";
 import "./MissionValue.css";
-import { Row, Col, Card, Image } from "react-bootstrap";
-import { IoCheckmarkDoneSharp } from "react-icons/io5";
+import { Row, Col, Image } from "react-bootstrap";
 import MissionImg from "../../assets/MissionImg.jpg";
 import MissionIcon1 from "../../assets/icon-Simplify-Access.png";
 import MissionIcon2 from "../../assets/icon-Healthcare.png";
@@ -12,7 +11,6 @@ import AOS from "aos";
 const MissionValuesSection = () => {
   useEffect(() => {
     AOS.init({
-      duration: 1000,
       duration: 1000,
       easing: "ease-in-out",
       once: false, 

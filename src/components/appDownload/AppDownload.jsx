@@ -9,13 +9,16 @@ import iosQR from "../../assets/iosQR.png";
 
 const AppDownload = () => {
   useEffect(() => {
-    AOS.init({ duration: 1000,duration: 1000,easing: "ease-in-out", 
+    AOS.init({
+      duration: 1000,
+      easing: "ease-in-out",
       once: false,   // set to true if you want animation only once
-      mirror: false, });
+      mirror: false,
+    });
 
-      setTimeout(() => {
-    AOS.refresh();
-  }, 100);
+    setTimeout(() => {
+      AOS.refresh();
+    }, 100);
   }, []);
   return (
     <section className="appDownloadSection overflow-hidden">

@@ -5,23 +5,19 @@ import HeroSection from "../../components/hero/HeroSection";
 import ImageTextSection from "../../components/imageText/ImageTextSection";
 import MissionValuesSection from "../../components/missionValue/MissionValue";
 import PartnersSlider from "../../components/partners/Partners";
-import { IoCheckmarkDoneSharp } from "react-icons/io5";
 import WhyTiryak from "../../components/whyTiryak/WhyTiryak";
 import SliderSec from "../../components/sliderSec/SliderSec";
 import AboutImg from "../../assets/about.png";
 import Product1 from "../../assets/CompleteHealthcareAccessinOneApp.png";
 import ConvenienceBeautyatYourFingertips from "../../assets/ConvenienceBeautyatYourFingertips.png";
 
-import Product3 from "../../assets/product3.png";
 import LoyaltyDiscounts from "../../assets/LoyaltyDiscounts.png";
-import Product4 from "../../assets/product4.png";
 import ConvenienceAccessibility from "../../assets/ConvenienceAccessibility.png";
 import logoIcon from "../../assets/tiryaq-logo-icon.svg";
 import AppDownload from "../../components/appDownload/AppDownload";
 import ContactSection from "../../components/contact/ContactSection";
 import TrustSection from "../../components/trustSec/TrustSection";
 import Footer from "../../components/footer/Footer";
-import { Col, Row } from "react-bootstrap";
 import Visions from "../../components/visions/Visions";
 
 

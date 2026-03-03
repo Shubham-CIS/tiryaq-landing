@@ -2,7 +2,6 @@ import React, { useEffect } from "react";
 import AOS from "aos";
 import { Row, Col, Image } from "react-bootstrap";
 import "./WhyTiryak.css"; 
-import { IoCheckmarkDoneSharp } from "react-icons/io5";
 import WhyTiryakImg from "../../assets/whyTiryaq.png"
 import hoverImg1 from "../../assets/hoverImg1.png"
 import hoverImg2 from "../../assets/hoverImg2.png"
@@ -11,14 +10,17 @@ import hoverImg4 from "../../assets/hoverImg4.png"
 
 const WhyTiryak = ({reverse = false}) => {
   useEffect(() => {
-    AOS.init({ duration: 1000,duration: 1000,easing: "ease-in-out", 
+    AOS.init({
+      duration: 1000,
+      easing: "ease-in-out",
       once: false,   // set to true if you want animation only once
-      mirror: false, });
+      mirror: false,
+    });
 
-      setTimeout(() => {
-    AOS.refresh();
-  }, 100);
-  }, []);
+    setTimeout(() => {
+      AOS.refresh();
+    }, 100);
+  });
   return (
     <div className="whyTiryakSection overflow-hidden py-5">
       <div className="innerContainer">
