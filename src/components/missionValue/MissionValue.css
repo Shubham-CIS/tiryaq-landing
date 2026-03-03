@@ -1,0 +1,132 @@
+.missionValueSec{
+    overflow: hidden;
+}
+
+.innerWrapper{
+    width: 100%;
+    max-width: 1660px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.mission-card {
+    border: 0;
+    border-radius: 24px;
+    padding: 24px;
+}
+
+.mission-card .card-body {
+    padding: 0;
+}
+
+.sideImg {
+  
+    position: relative;
+    right: -1rem;
+    bottom: -1px;
+    z-index: 1;
+
+}
+.feature-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 50px 30px 15px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Floating Icon */
+.feature-card .icon {
+  width: 64px;
+  height: 64px;
+  background: #0CBDBD;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: -32px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.feature-card .icon img {
+  width: 28px;
+  height: 28px;
+}
+
+.feature-card h3 {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1d2b4f;
+}
+
+.feature-card p {
+  margin-top: 12px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #6b7280;
+}
+.mission-img-wrapper {
+    position: relative;
+    display: inline-block;
+    border-radius: 24px;
+    overflow: hidden;
+}
+.mission-contact {
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    background: linear-gradient(180deg, rgba(12, 189, 189, 0) 1.91%, #165959 100%);
+    padding: 10px 0;
+    border-radius: 0px;
+    height: 50%;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding: 15px;
+}
+.mission-img-wrapper > img {
+    width: 100%;
+    height: auto;
+}
+.mission-contact .d-inline-flex.gap-1 {
+  color: #fff;
+}
+
+
+@media (max-width: 991px){
+  .sideImg {
+    right: 0;
+    border: 0;
+  }
+}
+@media (max-width: 767px){
+    .sideImg img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+    .sideImg{
+     right: 0px;
+    bottom: 0;
+}
+}
+
+.mission-contact .mission-contact-info {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+}

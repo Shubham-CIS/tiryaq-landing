@@ -1,0 +1,19 @@
+.productFeatures .productFeatures-top h2{
+    font-size: 56px;
+}
+.title-gradient {
+  background: linear-gradient(64deg, #31AFB4 13.3%, #0085BE 74.14%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@media (max-width:992px) {
+    .productFeatures .productFeatures-top h2{
+    font-size: 38px;
+}    
+}
+
+@media (max-width:767px) {
+    .productFeatures .productFeatures-top h2{
+    font-size: 30px;
+}    
+}

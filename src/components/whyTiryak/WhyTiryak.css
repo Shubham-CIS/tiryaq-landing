@@ -1,0 +1,125 @@
+.imgCol {
+  position: relative;
+}
+
+
+.hoverImg {
+  position: absolute;
+}
+
+.hoverImg1 {
+  top: -50px;
+  left: 0;
+  animation: float 3s ease-in-out infinite;
+}
+
+.hoverImg2 {
+  top: 22%;
+  right: 14%;
+  animation: float 3s ease-in-out infinite;
+}
+
+.hoverImg3 {
+  bottom: 13%;
+  right: 2%;
+  animation: float2 3s ease-in-out infinite;
+}
+
+.hoverImg4 {
+  left: 7%;
+  bottom: 20%;
+  animation: float2 3s ease-in-out infinite;
+}
+
+
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes float2 {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+
+@media (max-width:1360px) {
+  .hoverImg1 {
+    max-width: 44%;
+  }
+
+  .hoverImg2 {
+    max-width: 26%;
+  }
+
+  .hoverImg3,
+  .hoverImg4 {
+    max-width: 46%;
+  }
+}
+
+.whyTiryakList li div {
+    
+}
+.whyTiryakList li {
+  background-color: #F0F0F3;
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: #626276;
+}
+.whyTiryakList li .flex-32px {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+}
+.whyTiryakList li .content-whyTiryakList {
+  flex: 0 0 calc(100% - 32px);
+  width: calc(100% - 32px);
+  padding-left: 10px;
+}
+.whyTiryakList li .content-whyTiryakList strong {
+  font-weight: 500;
+  width: 100%;
+  display: block;
+  color: #1F1F1F;
+}
+
+[data-aos=fromTopToDown].aos-animate {
+  transform-origin: top center;
+  transition: all 0.4s ease;
+  animation: FromTopToDown 0.5s ease-in-out forwards;
+} 
+
+
+
+@keyframes FromTopToDown {
+  0% {
+    transform: translateY(5px)scaleY(0);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0px)scaleY(1);
+  }
+}

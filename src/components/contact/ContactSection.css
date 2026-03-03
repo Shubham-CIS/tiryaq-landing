@@ -1,0 +1,92 @@
+.contactSection{
+    --bs-border-radius: 0.75rem;
+}
+
+
+.formDdBtn {
+    background-color: var(--bs-body-bg);
+    background-clip: padding-box;
+    border: var(--bs-border-width) solid var(--bs-border-color);
+}
+
+.isoBg-color{
+
+}
+.isoBg-color {
+    position: relative;
+}
+.isoBg-color .Contactus1 {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+.isoBg-color .Contactus2 {
+    top: 0;
+    right: 0;
+    position: absolute;
+}
+.contactus-form {
+    box-shadow: 0px 8px 24px 0px #0000001F;
+    padding: 24px;
+    border-radius: 30px;
+}
+
+.title-gradient {
+  background: linear-gradient(64deg, #31AFB4 13.3%, #0085BE 74.14%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.form-bg-solid {
+    background: #F0F0F3;
+    padding: 24px;
+    border-radius: 15px;
+}
+.contact-gray-strip {
+    background: #F0F0F3;
+    padding: 15px 30px;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 40px;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+
+.Contactus1 {
+  animation: float 3.7s ease-in-out infinite;
+}
+.Contactus2 {
+  animation: float 4s ease-in-out infinite;
+}
+.isoBg-color.min-h-600 {
+    min-height: 600px;
+}
+
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes float2 {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
