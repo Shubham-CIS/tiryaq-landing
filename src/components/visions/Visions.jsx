@@ -17,15 +17,15 @@ import black_suit_2 from "../../assets/black_suit-2.png";
 
 const Visions = ( ) => {
   return (
- <section class="bg-light-yellow">
-        <div class="innerWrapper py-md-0 py-5">
+ <section className="bg-light-yellow">
+        <div className="innerWrapper py-md-0 py-5">
           
 
-          <div class="align-items-center row">
-            <div class="sideImg pt-lg-5 pe-lg-0 text-lg-end text-center  col">
-              <img alt="Mission Character" data-aos="fade-right" class="img-fluid w-auto" src={black_suit_2} />
+          <div className="align-items-center row">
+            <div className="sideImg pt-lg-5 pe-lg-0 text-lg-end text-center  col">
+              <img alt="Mission Character" data-aos="fade-right" className="img-fluid w-auto" src={black_suit_2} />
             </div>
-            <div class="ps-lg-0 py-md-5  col-lg-10 col-md-10 ps-lg-5">
+            <div className="ps-lg-0 py-md-5  col-lg-10 col-md-10 ps-lg-5">
               <div className="mb-5" data-aos="fade-in" data-aos-delay="50">
                 <h2>Our Visions</h2>
 
@@ -33,8 +33,8 @@ const Visions = ( ) => {
               </div>
                <Row className="">
               <Col lg={4}  md={6} sm={6} className="mb-5" data-aos="fade-up" data-aos-delay="50">
-                    <div class="feature-card vision-card">
-                      <div class="icon bg-yellow-1">
+                    <div className="feature-card vision-card">
+                      <div className="icon bg-yellow-1">
                         <img src={MissionIcon1} alt="" />
                       </div>
                       <h3>Accessibility</h3>
@@ -42,8 +42,8 @@ const Visions = ( ) => {
                     </div>
               </Col>
               <Col lg={4}  md={6} sm={6} className="mb-5" data-aos="fade-up" data-aos-delay="150">
-                    <div class="feature-card vision-card">
-                      <div class="icon bg-yellow-1">
+                    <div className="feature-card vision-card">
+                      <div className="icon bg-yellow-1">
                         <img src={MissionIcon2} alt="" />
                       </div>
                       <h3>Innovation</h3>
@@ -51,8 +51,8 @@ const Visions = ( ) => {
                     </div>
               </Col>
               <Col lg={4}  md={12} sm={12} className="mb-5" data-aos="fade-up" data-aos-delay="250">
-                    <div class="feature-card vision-card">
-                      <div class="icon bg-yellow-1">
+                    <div className="feature-card vision-card">
+                      <div className="icon bg-yellow-1">
                         <img src={MissionIcon3} alt="" />
                       </div>
                       <h3>Trust</h3>

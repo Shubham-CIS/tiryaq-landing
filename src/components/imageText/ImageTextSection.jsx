@@ -36,7 +36,7 @@ const ImageTextSection = ({
               <img src={imageBg} alt="" data-aos="roll-animation2" data-aos-delay="5000" className="w-auto" />
               {subheading && <div className="sub-title m-0"><span>{subheading}</span></div>}
               <h2 className={`fw-medium mb-4 mt-3 ${gradientext ? "title-gradient" : ""}`}>{title}</h2>
-              <p className="text-muted">{description}</p>
+              <div className="text-muted">{description}</div>
             </div>
           </Col>
 

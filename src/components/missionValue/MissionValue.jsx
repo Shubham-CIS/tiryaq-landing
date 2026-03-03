@@ -45,8 +45,8 @@ const MissionValuesSection = () => {
             <Col lg={6} className="ps-lg-0 py-md-5 ">
               <Row className="">
                 <Col md={6} sm={6} className="mb-5" data-aos="fade-up" data-aos-delay="100">
-                      <div class="feature-card">
-                        <div class="icon">
+                      <div className="feature-card">
+                        <div className="icon">
                           <img src={MissionIcon1} alt="" />
                         </div>
                         <h3>Connect Healthcare</h3>
@@ -54,8 +54,8 @@ const MissionValuesSection = () => {
                       </div>
                 </Col>
                 <Col md={6} sm={6} className="mb-5" data-aos="fade-up" data-aos-delay="200">
-                      <div class="feature-card">
-                        <div class="icon">
+                      <div className="feature-card">
+                        <div className="icon">
                           <img src={MissionIcon2} alt="" />
                         </div>
                         <h3>Simplify Access</h3>
@@ -63,8 +63,8 @@ const MissionValuesSection = () => {
                       </div>
                 </Col>
                 <Col md={6} sm={6} className="mb-5" data-aos="fade-up" data-aos-delay="300">
-                      <div class="feature-card">
-                        <div class="icon">
+                      <div className="feature-card">
+                        <div className="icon">
                           <img src={MissionIcon3} alt="" />
                         </div>
                         <h3>Empower Patients</h3>
@@ -72,8 +72,8 @@ const MissionValuesSection = () => {
                       </div>
                 </Col>
                 <Col md={6} sm={6} className="mb-5" data-aos="fade-up" data-aos-delay="400">
-                      <div class="feature-card">
-                        <div class="icon">
+                      <div className="feature-card">
+                        <div className="icon">
                           <img src={MissionIcon4} alt="" />
                         </div>
                         <h3>Deliver Value</h3>
