@@ -130,7 +130,7 @@
     }
 }
 
-@media (max-width: 992px) {
+@media (max-width: 991px) {
     .HeroSection h1 {
         font-size: 40px;
     }
@@ -430,5 +430,39 @@ padding: 10px;
     }
     .circle-item .innerBox-item {
         transform: translate(-50%, -50%) scale(0.6);
+    }
+}
+
+
+
+
+
+
+
+[dir="rtl"] .heroTopWrapper {
+    padding-left: 15%;
+    padding-right: 15px;
+}
+[dir="rtl"] .list-unstyled {
+    padding-right: 0;
+}
+[dir="rtl"] .whyTiryakList li .content-whyTiryakList {
+    padding-left: 0;
+    padding-right: 10px;
+}
+
+@media (min-width:992px) {
+    [dir="rtl"] .navbar-expand-lg .navbar-nav.ms-auto {
+        margin-left: 0 !important;
+        margin-right: auto !important;
+    }
+}
+
+
+
+@media( max-width: 1600px) {
+    .heroRight-blocks {
+                left: auto;
+                right: -5%;
     }
 }

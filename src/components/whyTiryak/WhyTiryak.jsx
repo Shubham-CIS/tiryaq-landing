@@ -22,7 +22,7 @@ const WhyTiryak = ({reverse = false}) => {
     }, 100);
   });
   return (
-    <div className="whyTiryakSection overflow-hidden py-5">
+    <div className="whyTiryakSection overflow-hidden py-5 whyTiryak-sec">
       <div className="innerContainer">
         <Row className={`align-items-center gap-md-0 gap-2 ${reverse ? "flex-row-reverse" : ""}`}>       
           <Col md={6} className="text-center position-relative imgCol "
@@ -36,7 +36,7 @@ const WhyTiryak = ({reverse = false}) => {
                 <Image src={hoverImg4} className="hoverImg hoverImg4" alt="" fluid  />
           </Col>
           
-          <Col md={6} className="ps-lg-5"
+          <Col md={6} className="pe-lg-5"
           data-aos={reverse ? "fade-right" : "fade-left"}
           >
             <h2 className="fw-medium mb-3 title-gradient">Why Tiryaq Stands Out</h2>
