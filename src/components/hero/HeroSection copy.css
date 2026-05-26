@@ -151,7 +151,7 @@
     }
 }
 
-@media (max-width: 992px) {
+@media (max-width: 991px) {
     .HeroSection h1 {
         font-size: 40px;
     }

@@ -96,3 +96,9 @@
     gap: 0px;
   }
 }
+
+
+
+[dir=rtl] .partnersSection .swiper-button-prev-custom, [dir=rtl] .partnersSection .swiper-button-next-custom {
+    scale: -1;
+}

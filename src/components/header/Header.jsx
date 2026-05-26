@@ -1,37 +1,84 @@
 import React from "react";
-import { Navbar, Nav, Container, Offcanvas } from "react-bootstrap";
+import {
+  Navbar,
+  Nav,
+  Container,
+  Offcanvas,
+  NavDropdown,
+} from "react-bootstrap";
+
+
 import Logo from "../../assets/logo.png";
 import { Link } from "react-router-dom";
-import './Header.css';
+
+import "./Header.css";
 
 const Header = () => {
   return (
-    <header className="header position-sticky top-0 ">
-    <Navbar expand="lg" className="bg-white shadow-sm py-2 headerNav">
-      <Container fluid className="customContainer">
-        <Navbar.Brand as={Link} to="/" className="d-flex align-items-center">
-          <img src={Logo} alt="Logo" className="me-2 img-fluid" />
-        </Navbar.Brand>
-        <Navbar.Toggle aria-controls="offcanvasNavbar" />
-        <Navbar.Offcanvas
-          id="offcanvasNavbar"
-          aria-labelledby="offcanvasNavbarLabel"
-          placement="end"
-        >
-          <Offcanvas.Header closeButton>
-            <Offcanvas.Title id="offcanvasNavbarLabel">Menu</Offcanvas.Title>
-          </Offcanvas.Header>
-          <Offcanvas.Body>
-            <Nav className="ms-auto gap-3">
-              <Nav.Link as={Link} to="/">Features</Nav.Link>
-              <Nav.Link as={Link} to="/">About Us</Nav.Link>
-              <Nav.Link as={Link} to="/">Contact Us</Nav.Link>
-              <Nav.Link as={Link} to="/terms">Terms of Use</Nav.Link>
-            </Nav>
-          </Offcanvas.Body>
-        </Navbar.Offcanvas>
-      </Container>
-    </Navbar>
+    <header className="header position-sticky top-0">
+      <Navbar expand="lg" className="bg-white py-2 headerNav">
+        <Container fluid className="customContainer">
+          <Navbar.Brand
+            as={Link}
+            to="/"
+            className="d-flex align-items-center"
+          >
+            <img src={Logo} alt="Logo" className="img-fluid" />
+          </Navbar.Brand>
+
+          <Navbar.Toggle aria-controls="offcanvasNavbar" />
+
+          <Navbar.Offcanvas
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+            placement="end"
+          >
+            <Offcanvas.Header closeButton>
+              <Offcanvas.Title id="offcanvasNavbarLabel">
+                Menu
+              </Offcanvas.Title>
+            </Offcanvas.Header>
+
+            <Offcanvas.Body>
+              <Nav className="ms-auto align-items-lg-center headerMenu">
+                <Nav.Link as={Link} to="/">
+                  Features
+                </Nav.Link>
+
+                <Nav.Link as={Link} to="/">
+                  About Us
+                </Nav.Link>
+
+                <Nav.Link as={Link} to="/">
+                  Contact Us
+                </Nav.Link>
+
+                <Nav.Link as={Link} to="/terms">
+                  Terms of Use
+                </Nav.Link>
+
+                {/* Language Dropdown */}
+                <NavDropdown
+                  title={
+                    <span className="languageDropdown">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fillRule="evenodd" clipRule="evenodd" d="M12 1.25C13.4117 1.25 14.8101 1.52811 16.1143 2.06836C17.4184 2.60859 18.6034 3.40033 19.6016 4.39844C20.5997 5.3966 21.3914 6.58167 21.9316 7.88574C22.4718 9.18996 22.75 10.5883 22.75 12C22.75 13.4117 22.4718 14.8101 21.9316 16.1143C21.3914 17.4184 20.5997 18.6034 19.6016 19.6016C18.6034 20.5997 17.4184 21.3914 16.1143 21.9316C14.8101 22.4718 13.4117 22.75 12 22.75C10.5883 22.75 9.18996 22.4718 7.88574 21.9316C6.58167 21.3914 5.3966 20.5997 4.39844 19.6016C3.40033 18.6034 2.6086 17.4184 2.06836 16.1143C1.52812 14.8101 1.25 13.4117 1.25 12C1.25 10.5883 1.52812 9.19 2.06836 7.88574C2.60859 6.58164 3.40031 5.39657 4.39844 4.39844C5.39657 3.40031 6.58164 2.6086 7.88574 2.06836C9.18999 1.52813 10.5883 1.25 12 1.25ZM8.7627 12.75C8.79424 13.7668 8.88823 14.7643 9.04395 15.7041C9.23805 16.8757 9.5208 17.9245 9.86816 18.793C10.2178 19.6669 10.6134 20.3084 11.0088 20.7178L11.1533 20.8574C11.4844 21.1538 11.7714 21.25 12 21.25C12.2612 21.25 12.5987 21.1242 12.9912 20.7178L13.1396 20.5537C13.485 20.1447 13.8259 19.5577 14.1318 18.793C14.4792 17.9246 14.762 16.8757 14.9561 15.7041C15.1118 14.7643 15.2058 13.7668 15.2373 12.75H8.7627ZM2.7832 12.75C2.86113 13.7078 3.08522 14.6495 3.4541 15.54C3.91895 16.6623 4.60011 17.6821 5.45898 18.541C6.31785 19.3999 7.33773 20.081 8.45996 20.5459L8.88477 20.71C8.99214 20.7484 9.10039 20.784 9.20898 20.8184C8.93742 20.3835 8.69173 19.8899 8.47559 19.3496C8.08009 18.3608 7.77239 17.2043 7.56445 15.9492C7.39489 14.9258 7.29372 13.8458 7.26172 12.75H2.7832ZM16.7383 12.75C16.7063 13.8458 16.6051 14.9258 16.4355 15.9492C16.2276 17.2042 15.92 18.3608 15.5244 19.3496C15.309 19.8881 15.0653 20.3807 14.7949 20.8145C15.0463 20.7347 15.2956 20.6472 15.54 20.5459C16.6623 20.081 17.6821 19.3999 18.541 18.541C19.3999 17.6821 20.081 16.6623 20.5459 15.54C20.9148 14.6495 21.1389 13.7078 21.2168 12.75H16.7383ZM14.791 3.18359C15.0622 3.61807 15.3085 4.11065 15.5244 4.65039L15.6689 5.0293C15.9955 5.93013 16.2536 6.95283 16.4355 8.05078C16.6051 9.07422 16.7063 10.1542 16.7383 11.25H21.2188C21.1532 10.4431 20.9829 9.6478 20.71 8.88477L20.5459 8.45996C20.081 7.33773 19.3999 6.31785 18.541 5.45898C17.6821 4.6001 16.6623 3.91894 15.54 3.4541C15.2942 3.35229 15.0438 3.26362 14.791 3.18359ZM9.20508 3.18359C8.95347 3.26335 8.70461 3.35277 8.45996 3.4541C7.33777 3.91896 6.31788 4.60009 5.45898 5.45898C4.60009 6.31789 3.91895 7.33778 3.4541 8.45996C3.08521 9.35054 2.86113 10.2922 2.7832 11.25H7.26172C7.29372 10.1542 7.39489 9.07424 7.56445 8.05078C7.77239 6.7958 8.08009 5.63914 8.47559 4.65039L8.62695 4.28906C8.80325 3.88945 8.99592 3.51873 9.20508 3.18359ZM12 2.75C11.7714 2.75 11.4844 2.84624 11.1533 3.14258L11.0088 3.28223C10.6135 3.69155 10.2178 4.33305 9.86816 5.20703C9.5208 6.07546 9.23805 7.12438 9.04395 8.2959C8.88824 9.23576 8.79424 10.2332 8.7627 11.25H15.2373C15.2058 10.2332 15.1118 9.23576 14.9561 8.2959C14.762 7.12436 14.4792 6.07542 14.1318 5.20703C13.7822 4.33309 13.3865 3.69157 12.9912 3.28223C12.5987 2.8758 12.2613 2.75 12 2.75Z" fill="#2D2D37"/>
+                      </svg>
+                      English
+                    </span>
+                  }
+                  id="language-dropdown"
+                  align="end"
+                  className="languageNavDropdown"
+                >
+                  <NavDropdown.Item>English</NavDropdown.Item>
+                  <NavDropdown.Item>العربية</NavDropdown.Item>
+                </NavDropdown>
+              </Nav>
+            </Offcanvas.Body>
+          </Navbar.Offcanvas>
+        </Container>
+      </Navbar>
     </header>
   );
 };

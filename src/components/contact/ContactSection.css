@@ -90,3 +90,11 @@
     transform: translateY(0);
   }
 }
+
+
+@media (min-width: 992px) {
+  [dir="rtl"] .pe-lg-5.mb-md-0 {
+      padding-right: 15px !important;
+      padding-left: 3rem !important;
+  }
+}

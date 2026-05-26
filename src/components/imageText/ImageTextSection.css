@@ -52,3 +52,10 @@ color: #626276;
   display: block;
   color: #1F1F1F;
 }
+
+
+
+[dir=rtl] .featuresList li .content-featuresList {
+  padding-left: 0;
+  padding-right: 10px;
+}

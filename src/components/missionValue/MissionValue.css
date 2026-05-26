@@ -130,3 +130,15 @@
   padding-left: 30px;
   padding-right: 30px;
 }
+
+[dir="rtl"] .sideImg {
+    right: 0rem;
+    left: -1rem;
+}
+
+@media(min-width: 992px) {
+  [dir="rtl"] .sideImg.pt-lg-5.ps-lg-5{
+    padding-left: 15px !important;
+    padding-right: 3rem !important;
+  }
+}

@@ -68,7 +68,7 @@ h2 {
   -webkit-text-fill-color: transparent;
 }
 
-@media (max-width: 992px){
+@media (max-width: 991px){
   h2 {font-size: 34px;}
 }
 

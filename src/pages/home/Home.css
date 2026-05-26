@@ -17,3 +17,13 @@
     font-size: 30px;
 }    
 }
+
+[dir=rtl] .productFeatures .imgTxtSection:nth-child(2n - 1) .pe-md-5 {
+    padding-left: 3rem !important;
+    padding-right: 0px !important;
+}
+
+[dir=ltr] .productFeatures .imgTxtSection:nth-child(2n - 1) .pe-md-5 {
+    padding-left: 0rem !important;
+    padding-right: 3rem !important;
+}
