@@ -421,6 +421,7 @@ padding: 10px;
         max-width: 100%;
         width: 100%;
         left: 0;
+        right: 0;
     }
 }
 @media (max-width: 575px) {
@@ -461,8 +462,8 @@ padding: 10px;
 
 
 @media( max-width: 1600px) {
-    .heroRight-blocks {
-                left: auto;
-                right: -5%;
+    [dir="rtl"] .heroRight-blocks {
+        left: auto;
+        right: -5%;
     }
 }
