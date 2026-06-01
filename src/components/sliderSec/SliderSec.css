@@ -76,7 +76,6 @@
 
 .SliderWrapperGrid {
   display: flex;
-  overflow: hidden;
 }
 
 .SliderWrapperGrid .rightImg {
@@ -130,7 +129,7 @@
   }
 
   .sliderSection .slider-next {
-    left: -22px;
+    left: 22px;
   }
   .SliderWrapperGrid .rightImg {
     width: 100%;
